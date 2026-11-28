@@ -1,0 +1,49 @@
+{
+	"$schema": "./node_modules/@emdash-cms/plugin-cli/schemas/emdash-plugin.schema.json",
+
+	"slug": "coffer",
+	"publisher": "did:plc:cmbxrwdt4hdl43g67bd6xegk",
+
+	"license": "MIT",
+	"author": { "name": "The Coffer authors" },
+	"security": { "url": "https://github.com/dwightsabeast/coffer/security/advisories/new" },
+	"description": "Accept Monero tips. Needs a separate Linux wallet host and a small edit to your site's code. Node-hosted sites only for now.",
+	"repo": "https://github.com/dwightsabeast/coffer",
+	// Search keywords (spec change 41 item 8; the registry takes five at most).
+	"keywords": ["monero", "xmr", "payments", "tips", "privacy"],
+
+	"name": "Coffer",
+	// The registry listing's sections, profile text inlined at publish (2,000 graphemes at most each). Description: "What
+	// you'll need" and "Why a separate machine" (spec change 41 item 9). Installation: release 1 covers tips, release 2
+	// adds gated content (isPaid) to it. Security: a plain summary of docs/security-report.md (ASD-STE100 wording).
+	"sections": {
+		"description": { "file": "./docs/description.md" },
+		"installation": { "file": "./docs/installation.md" },
+		"security": { "file": "./docs/security.md" }
+	},
+
+	// The hosts EmDash installs this release on (spec change 41 item 3). Matches
+	// the emdash peer range in package.json; astro matches the theme's peer.
+	"release": {
+		"requires": { "env:emdash": ">=1.5.0 <2.0.0", "env:astro": ">=7.3.5 <8.0.0" },
+		// The listing icon: a hand-made pixel-art chest, 256x256 PNG. Uploaded at publish,
+		// not part of the bundle.
+		"artifacts": { "icon": { "file": "./images/coffer-icon.png" } }
+	},
+
+	// Trust contract (spec, "Plugin manifest", revision 69). Frozen: changing any of it needs a new version and the
+	// maintainer's approval; broadening it is a major version.
+	"capabilities": ["content:read", "network:request"],
+	"allowedHosts": ["api.coingecko.com", "api.kraken.com"],
+	"storage": {
+		"pool": { "indexes": ["status"], "uniqueIndexes": ["addrIndex"] },
+		"invoices": {
+			"indexes": ["status", "expiresAt", ["kind", "createdAt"]],
+			"uniqueIndexes": ["token", "subaddress"]
+		}
+	},
+	"admin": {
+		"pages": [{ "path": "/payments", "label": "Monero payments", "icon": "coins" }],
+		"widgets": [{ "id": "xmr-status", "title": "Monero payments", "size": "half" }]
+	}
+}

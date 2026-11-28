@@ -1,0 +1,47 @@
+{
+	"name": "@cofferhq/astro",
+	"version": "1.0.0",
+	"description": "Astro components for Coffer, Monero payments for EmDash: the tip button and its endpoint, the /pay page and checkout messages.",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/dwightsabeast/coffer.git",
+		"directory": "theme"
+	},
+	"type": "module",
+	"exports": {
+		"./PayPage.astro": "./src/PayPage.astro",
+		"./page": "./src/page.ts",
+		"./TipButton.astro": "./src/TipButton.astro",
+		"./tip": "./src/tip.ts",
+		"./messages": "./src/messages.ts",
+		"./qr": "./src/qr.ts"
+	},
+	"files": [
+		"src",
+		"README.md"
+	],
+	"keywords": [
+		"astro-component",
+		"emdash",
+		"monero"
+	],
+	"scripts": {
+		"test": "vitest run",
+		"typecheck": "tsc --noEmit"
+	},
+	"peerDependencies": {
+		"astro": ">=7.3.5 <8",
+		"emdash": ">=1.5.0 <2"
+	},
+	"devDependencies": {
+		"astro": "7.3.5",
+		"emdash": "1.5.0",
+		"typescript": "5.9.3",
+		"vitest": "4.1.11"
+	},
+	"packageManager": "pnpm@12.8.1",
+	"publishConfig": {
+		"access": "public"
+	}
+}

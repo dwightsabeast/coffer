@@ -1,0 +1,24 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+# xmr-pay hash-list verifier test file. Not a real Monero release.
+#
+## CLI
+1111111111111111111111111111111111111111111111111111111111111111  monero-linux-x64-v0.18.5.1.tar.bz2
+2222222222222222222222222222222222222222222222222222222222222222  monero-linux-armv8-v0.18.5.1.tar.bz2   
+- -- a line starting with a dash is dash-escaped in the signed file
+#	
+-----BEGIN PGP SIGNATURE-----
+
+iQGzBAEBCAAdFiEEJTRRJ7Fyoiuvxy+i7pifK9ZtCFMFAmlVuQAACgkQ7pifK9Zt
+CFOk3QwAuPLYk6VWJjH8rJrod4tqUYvleBGCHGhSwR62F+J/9Ve2nPZCcmPG1E9Y
+lRNdQ1wbgbeQZBAb2W4hH64u4XtTDe4DKbIYvSvq5S80ezmwYLoubjjYstiSD3me
+tpf3XZr0nk380m6LsYqkF4pr5vbd6by0VQX6DaE3N5gtY40IwflLikT2UraTFxY7
+SzmrOX1gCrNLE6Sy/gJbyYtcHPGXKoNn539nEgkJ4krwSPNBet2U41Jb7Lff7gIu
+vDQiWniTjRFVf3EMv/fp1yg19/LqcXgyraW5IK+901nUh9TMicV3LellhL08CT02
+oEj+Znturqz35pCSkT/iWukFV+OyTJbDB0JTHfMj+dbriiruWtdhC8VPLzN6GtPO
+2ltngw3Xbn5usSMbt+3+maUJXDliE26rjUtgFJOYxyf6brOhLI1kU2ZjeaXRf1LX
+fJJb5c/wwTI2xF1NhFt0OTaSMYXkh4RtPG62rJEyouMc16MYPxd6HQwF54iFDFz1
+5POdnYQQ
+=ccYz
+-----END PGP SIGNATURE-----

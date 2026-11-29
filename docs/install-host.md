@@ -48,6 +48,8 @@ get.coffer.party/
 
 Every file in a version folder is listed. A version's entry is added once, when that version is first uploaded, and never edited.
 
+**The one exception (2026-11-28):** version 1.0.0 and its entry were removed. It was built from the project's development repository, which isn't public, so it can't be checked against this one. 1.0.1 replaced it with the same code, built here.
+
 ## The upload folder: back it up
 
 **Every Pages upload replaces the whole site.** A file missing from an upload is no longer served. Your upload folder is therefore the only complete copy of every published version.
